@@ -64,7 +64,7 @@
   "devDependencies": {
     "@types/node-fetch": "^2.6.10",
     "esbuild": "^0.25.10",
-    "mkver": "^5.0.4",
+    "mkver": "^5.0.5",
     "nock": "14.0.17",
     "nodemon": "^3.1.5",
     "smee-client": "^4.3.1",
